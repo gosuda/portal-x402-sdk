@@ -20,7 +20,8 @@ jobs:
 
   release:
     needs: verify
-    runs-on: depot-ubuntu-24.04
+    # npm provenance attestation requires a GitHub-hosted runner.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
